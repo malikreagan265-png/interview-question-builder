@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Interview Question Generator — Competency-Based Interview Questions & Scorecard Builder</title>
+  <meta name="description" content="Stop asking the same 10 questions in every interview. AI question generator by competency, 34-question bank, and interview scorecard builder. $67 one-time." />
+  <meta name="keywords" content="interview questions, interview question generator, competency based interview questions, behavioural interview questions, structured interview, interview scorecard, hiring manager tools, HR interview tools" />
+  <link rel="canonical" href="https://malikreagan.gumroad.com/l/interview-question-builder" />
+
+  <!-- OG -->
+  <meta property="og:title" content="Interview Question Builder — Ask Better Questions, Make Better Hires" />
+  <meta property="og:description" content="AI question generator by competency, 34-question bank, and scorecard builder. Structured interviews that actually differentiate candidates." />
+  <meta property="og:type" content="website" />
+
+  <!-- Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Interview Question Builder",
+    "applicationCategory": "BusinessApplication",
+    "description": "AI-powered interview question generator with competency mapping, 34-question bank, and interview scorecard builder for structured hiring.",
+    "offers": { "@type": "Offer", "price": "67.00", "priceCurrency": "USD" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "38" }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What are good competency based interview questions?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Good competency-based interview questions are specific to the competency being assessed, ask candidates to describe real past situations rather than hypothetical responses, use action verbs that prompt STAR-format answers (Situation, Task, Action, Result), and are calibrated to the seniority level of the role. For example, a leadership competency question for a senior hire might be: 'Tell me about a time you had to lead a team through a significant change. What was your approach and what was the outcome?' The Interview Question Builder generates questions like these, mapped to the specific competencies that matter for your role."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a structured interview?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A structured interview is one where every candidate is asked the same pre-determined questions in the same order, with responses evaluated against the same criteria. Research consistently shows structured interviews are significantly more predictive of job performance than unstructured ones — because they reduce interviewer bias, produce comparable data across candidates, and force interviewers to assess what actually matters for the role. The Interview Question Builder creates structured interview guides with competency-mapped questions and a scorecard for consistent evaluation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you evaluate candidates after an interview?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The most reliable way to evaluate interview candidates is with a structured scorecard completed immediately after the interview — before discussing with other interviewers. Rate each competency on a consistent scale (1-5 is standard), capture specific evidence from the interview for each rating, note any concerns or standout moments, and record your overall recommendation. Waiting until after group discussion, or relying on memory days later, significantly reduces the quality of the evaluation. The Interview Question Builder's scorecard builder produces this framework automatically from your selected competencies."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the STAR method for interview questions?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "STAR stands for Situation, Task, Action, Result. It's a framework for asking and answering behavioural interview questions. The interviewer asks about a past situation, and the candidate describes: the Situation they were in, the Task they were responsible for, the Actions they took, and the Results that followed. STAR questions are more predictive than hypothetical questions because they're grounded in what candidates have actually done. The Interview Question Builder generates STAR-format behavioural questions mapped to specific competencies, with follow-up probes to draw out each element."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --navy: #1A2035;
+      --navy2: #222840;
+      --teal: #0B7A7A;
+      --teal2: #0D9090;
+      --teal-dim: #0B7A7A14;
+      --teal-soft: #0B7A7A28;
+      --amber: #B87020;
+      --amber-dim: #B8702014;
+      --cream: #FDFBF7;
+      --cream2: #F6F3EC;
+      --cream3: #EDE9DF;
+      --rule: #D8D3C8;
+      --rule2: #E5E1D8;
+      --ink: #1C1C18;
+      --ink2: #3C3C36;
+      --ink3: #6C6C64;
+      --ink4: #9C9C94;
+      --green: #1A6B3C;
+      --green-dim: #1A6B3C14;
+      --white: #FFFFFF;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--cream);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 15px; line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container { max-width: 880px; margin: 0 auto; padding: 0 36px; }
+
+    /* NAV */
+    nav {
+      background: var(--navy);
+      border-bottom: 2px solid var(--teal);
+      padding: 0 36px; height: 56px;
+      display: flex; justify-content: space-between; align-items: center;
+      position: sticky; top: 0; z-index: 100;
+    }
+    .nav-logo {
+      font-family: 'Lora', serif;
+      font-size: 16px; font-weight: 600; color: var(--white);
+      text-decoration: none;
+    }
+    .nav-logo em { font-style: italic; color: var(--teal2); }
+    .nav-cta {
+      background: var(--teal); color: var(--white);
+      font-family: 'DM Mono', monospace;
+      font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+      padding: 9px 20px; text-decoration: none;
+      font-weight: 500; transition: all 0.15s;
+    }
+    .nav-cta:hover { background: var(--teal2); transform: translateY(-1px); }
+
+    /* HERO */
+    .hero {
+      background: var(--navy);
+      padding: 88px 0 72px;
+      border-bottom: 3px solid var(--teal);
+      position: relative; overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse 50% 60% at 10% 50%, rgba(11,122,122,0.08) 0%, transparent 60%),
+                  radial-gradient(ellipse 40% 50% at 90% 20%, rgba(26,32,53,0.5) 0%, transparent 60%);
+    }
+    .hero-inner { position: relative; }
+    .hero-kicker {
+      font-family: 'DM Mono', monospace;
+      font-size: 9px; letter-spacing: 5px; text-transform: uppercase;
+      color: var(--ink4); margin-bottom: 20px;
+      display: flex; align-items: center; gap: 12px;
+    }
+    .hero-kicker::before { content: '💬'; font-size: 14px; }
+    .hero-h1 {
+      font-family: 'Lora', serif;
+      font-size: clamp(38px, 5.5vw, 72px);
+      font-weight: 700; line-height: 1.05;
+      color: var(--white); margin-bottom: 24px; letter-spacing: -0.5px;
+    }
+    .hero-h1 em { font-style: italic; font-weight: 400; color: var(--teal2); display: block; }
+    .hero-sub {
+      font-size: 16px; color: var(--ink4);
+      max-width: 540px; line-height: 1.8;
+      margin-bottom: 40px; font-weight: 300;
+    }
+    .hero-actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin-bottom: 52px; }
+    .btn-primary {
+      background: var(--teal); color: var(--white);
+      font-family: 'DM Mono', monospace;
+      font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+      padding: 16px 40px; text-decoration: none;
+      font-weight: 500; transition: all 0.2s; display: inline-block;
+    }
+    .btn-primary:hover { background: var(--teal2); transform: translateY(-2px); box-shadow: 0 10px 40px rgba(11,122,122,0.3); }
+    .btn-ghost {
+      color: var(--ink4); font-family: 'DM Mono', monospace;
+      font-size: 10px; letter-spacing: 2px; text-decoration: none;
+      border-bottom: 1px solid rgba(156,156,148,0.3); padding-bottom: 2px;
+      text-transform: uppercase; transition: all 0.15s;
+    }
+    .btn-ghost:hover { color: var(--white); }
+
+    /* question preview */
+    .q-preview { max-width: 560px; background: var(--white); border: 1px solid var(--rule); overflow: hidden; }
+    .qp-comp { padding: 10px 16px; background: var(--cream2); border-bottom: 1px solid var(--rule); display: flex; align-items: center; gap: 8px; }
+    .qp-comp-icon { font-size: 14px; }
+    .qp-comp-name { font-family: 'DM Mono', monospace; font-size: 8px; letter-spacing: 2px; text-transform: uppercase; color: var(--teal); }
+    .qp-item { padding: 12px 16px; border-bottom: 1px solid var(--rule2); }
+    .qp-item:last-child { border-bottom: none; }
+    .qp-num { font-family: 'DM Mono', monospace; font-size: 9px; color: var(--teal); margin-bottom: 4px; }
+    .qp-text { font-size: 13px; color: var(--ink); line-height: 1.5; font-weight: 500; margin-bottom: 6px; }
+    .qp-badge { display: inline-block; padding: 2px 8px; font-family: 'DM Mono', monospace; font-size: 7px; letter-spacing: 1px; text-transform: uppercase; border-radius: 1px; }
+
+    /* SECTIONS */
+    .section { padding: 88px 0; border-top: 1px solid var(--rule); }
+    .eyebrow { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 5px; text-transform: uppercase; color: var(--teal); margin-bottom: 16px; }
+    .section-title { font-family: 'Lora', serif; font-size: clamp(30px, 4.5vw, 52px); font-weight: 700; line-height: 1.05; margin-bottom: 14px; letter-spacing: -0.3px; }
+    .section-title em { font-style: italic; font-weight: 400; color: var(--teal); }
+    .section-sub { font-size: 15px; color: var(--ink3); max-width: 540px; line-height: 1.8; font-weight: 300; margin-bottom: 52px; }
+
+    /* BAD VS GOOD */
+    .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 48px; }
+    @media(max-width:640px) { .compare { grid-template-columns: 1fr; } }
+    .cmp { border: 1px solid var(--rule); overflow: hidden; }
+    .cmp-head { padding: 14px 18px; border-bottom: 1px solid var(--rule); }
+    .cmp-label { font-family: 'DM Mono', monospace; font-size: 8px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 4px; }
+    .cmp-title { font-family: 'Lora', serif; font-size: 17px; font-weight: 700; }
+    .cmp-body { padding: 16px 18px; }
+    .cmp-q { padding: 10px 0; border-bottom: 1px solid var(--rule2); font-size: 13px; font-style: italic; display: flex; gap: 10px; line-height: 1.5; }
+    .cmp-q:last-child { border-bottom: none; }
+    .cmp-icon { flex-shrink: 0; }
+    .bad .cmp-head { background: var(--cream2); }
+    .bad .cmp-label { color: var(--ink3); }
+    .bad .cmp-title { color: var(--ink); }
+    .bad .cmp-q { color: var(--ink3); }
+    .good .cmp-head { background: var(--teal-dim); }
+    .good .cmp-label { color: var(--teal); }
+    .good .cmp-title { color: var(--navy); }
+    .good .cmp-q { color: var(--ink2); font-style: normal; font-weight: 500; }
+
+    /* TOOLS */
+    .tool-list { display: flex; flex-direction: column; gap: 2px; margin-top: 48px; }
+    .tool-row { display: grid; grid-template-columns: 56px 1fr; background: var(--white); border: 1px solid var(--rule); }
+    .tool-num { display: flex; align-items: center; justify-content: center; background: var(--cream2); color: var(--teal); font-family: 'Lora', serif; font-size: 22px; font-style: italic; font-weight: 700; border-right: 1px solid var(--rule); }
+    .tool-body { padding: 22px 26px; }
+    .tool-tag { font-family: 'DM Mono', monospace; font-size: 8px; letter-spacing: 3px; text-transform: uppercase; color: var(--teal); margin-bottom: 8px; }
+    .tool-name { font-family: 'Lora', serif; font-size: 20px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+    .tool-desc { font-size: 13px; color: var(--ink3); line-height: 1.7; margin-bottom: 12px; font-weight: 300; }
+    .tool-chips { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tool-chip { font-family: 'DM Mono', monospace; font-size: 9px; padding: 3px 10px; border: 1px solid var(--rule); color: var(--ink4); text-transform: uppercase; letter-spacing: 1px; }
+
+    /* COMPETENCIES */
+    .comp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 8px; margin-top: 48px; }
+    .comp-card { background: var(--white); border: 1px solid var(--rule); padding: 16px; }
+    .cc-icon { font-size: 20px; margin-bottom: 8px; }
+    .cc-name { font-weight: 600; color: var(--navy); font-size: 13px; margin-bottom: 4px; }
+    .cc-desc { font-size: 11px; color: var(--ink3); line-height: 1.5; font-weight: 300; }
+
+    /* SCORECARD PREVIEW */
+    .sc-preview { background: var(--white); border: 1px solid var(--rule); overflow: hidden; margin-top: 48px; }
+    .scp-head { background: var(--navy); padding: 16px 20px; }
+    .scp-role { font-family: 'DM Mono', monospace; font-size: 8px; letter-spacing: 2px; text-transform: uppercase; color: var(--teal2); margin-bottom: 4px; }
+    .scp-name { font-family: 'Lora', serif; font-size: 18px; font-weight: 700; color: var(--white); }
+    .scp-row { display: grid; grid-template-columns: 1fr auto; border-bottom: 1px solid var(--rule2); align-items: center; }
+    .scp-row:last-child { border-bottom: none; }
+    .scp-body { padding: 12px 18px; }
+    .scp-comp { font-family: 'DM Mono', monospace; font-size: 7px; letter-spacing: 2px; text-transform: uppercase; color: var(--teal); margin-bottom: 3px; }
+    .scp-name2 { font-size: 13px; font-weight: 600; color: var(--ink); }
+    .scp-dots { display: flex; gap: 4px; padding: 12px 18px; border-left: 1px solid var(--rule2); }
+    .scp-dot { width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid var(--rule); display: flex; align-items: center; justify-content: center; font-size: 8px; font-weight: 700; }
+    .scp-dot.filled { background: var(--teal); border-color: var(--teal); color: var(--white); }
+
+    /* TESTIMONIALS */
+    .test-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin-top: 48px; }
+    .test-card { background: var(--white); border: 1px solid var(--rule); padding: 26px; border-top: 3px solid var(--teal); }
+    .stars { color: var(--teal); font-size: 12px; letter-spacing: 3px; margin-bottom: 12px; }
+    .test-card p { font-family: 'Lora', serif; font-size: 14px; font-style: italic; color: var(--ink2); line-height: 1.8; margin-bottom: 14px; }
+    .test-attr { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 2px; color: var(--ink4); text-transform: uppercase; }
+
+    /* PRICING */
+    .pricing-card { max-width: 520px; margin: 48px auto 0; background: var(--white); border: 2px solid var(--navy); overflow: hidden; }
+    .pricing-top { background: var(--navy); padding: 40px 44px; text-align: center; }
+    .pricing-kicker { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 4px; text-transform: uppercase; color: var(--ink4); margin-bottom: 14px; }
+    .price { font-family: 'Lora', serif; font-size: 80px; font-weight: 700; color: var(--white); line-height: 1; letter-spacing: -2px; }
+    .price-sub { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: var(--ink4); margin-top: 6px; }
+    .pricing-body { padding: 36px 44px; }
+    .feature-list { list-style: none; margin-bottom: 32px; }
+    .feature-list li { display: flex; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--rule); font-size: 13px; color: var(--ink2); line-height: 1.5; }
+    .feature-list li:last-child { border-bottom: none; }
+    .check { color: var(--teal); flex-shrink: 0; padding-top: 2px; }
+    .btn-purchase { display: block; width: 100%; background: var(--teal); color: var(--white); font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; padding: 18px; text-align: center; text-decoration: none; font-weight: 500; transition: all 0.15s; }
+    .btn-purchase:hover { background: var(--teal2); transform: translateY(-1px); }
+    .guarantee { text-align: center; margin-top: 14px; font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 1px; color: var(--ink4); text-transform: uppercase; }
+
+    /* FAQ */
+    .faq-list { margin-top: 48px; border: 1px solid var(--rule); background: var(--white); }
+    .faq-item { border-bottom: 1px solid var(--rule); }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-q { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 22px 28px; cursor: pointer; font-family: 'Lora', serif; font-size: 18px; font-weight: 700; color: var(--navy); line-height: 1.3; background: none; border: none; width: 100%; text-align: left; transition: background 0.15s; }
+    .faq-q:hover { background: var(--cream2); }
+    .faq-toggle { color: var(--teal); font-size: 22px; font-weight: 300; line-height: 1; flex-shrink: 0; font-family: sans-serif; }
+    .faq-a { display: none; padding: 0 28px 22px; font-size: 14px; color: var(--ink3); line-height: 1.8; font-weight: 300; }
+
+    /* CTA */
+    .cta-section { background: var(--navy); padding: 96px 0; border-top: 3px solid var(--teal); text-align: center; }
+    .cta-section h2 { font-family: 'Lora', serif; font-size: clamp(30px, 5vw, 58px); font-weight: 700; color: var(--white); line-height: 1.05; margin-bottom: 16px; }
+    .cta-section h2 em { font-style: italic; font-weight: 400; color: var(--teal2); }
+    .cta-section p { font-size: 15px; color: var(--ink4); margin-bottom: 36px; max-width: 440px; margin-left: auto; margin-right: auto; line-height: 1.8; font-weight: 300; }
+    .cta-note { margin-top: 16px; font-family: 'DM Mono', monospace; font-size: 9px; color: var(--ink4); letter-spacing: 2px; text-transform: uppercase; }
+
+    /* FOOTER */
+    footer { padding: 28px 36px; border-top: 1px solid var(--rule); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; background: var(--cream2); }
+    .footer-logo { font-family: 'Lora', serif; font-size: 14px; font-weight: 600; color: var(--ink3); }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a { font-family: 'DM Mono', monospace; font-size: 9px; color: var(--ink4); text-decoration: none; letter-spacing: 1px; text-transform: uppercase; }
+    .footer-links a:hover { color: var(--ink); }
+
+    /* ANIMATIONS */
+    @keyframes fadeUp { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
+    .hero-inner > * { animation: fadeUp 0.45s ease both; opacity: 0; }
+    .hero-kicker  { animation-delay: 0.05s; }
+    .hero-h1      { animation-delay: 0.1s; }
+    .hero-sub     { animation-delay: 0.18s; }
+    .hero-actions { animation-delay: 0.24s; }
+    .q-preview    { animation-delay: 0.3s; }
+
+    @media (max-width: 600px) {
+      .container { padding: 0 20px; }
+      .section { padding: 60px 0; }
+      nav { padding: 0 20px; }
+      .pricing-top, .pricing-body { padding: 28px 24px; }
+      footer { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">Interview Question <em>Builder</em></a>
+  <a href="https://malikreagan.gumroad.com/l/interview-question-builder" class="nav-cta">Get It — $67</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-kicker">HR Intelligence Suite · Interview Tools</div>
+      <h1 class="hero-h1">
+        Ask better questions.
+        <em>Make better hires.</em>
+      </h1>
+      <p class="hero-sub">
+        Stop asking the same 10 questions in every interview. AI question generator mapped to competencies, 34-question bank, and a structured scorecard builder.
+      </p>
+      <div class="hero-actions">
+        <a href="https://malikreagan.gumroad.com/l/interview-question-builder" class="btn-primary">Get the Question Builder — $67</a>
+        <a href="#tools" class="btn-ghost">See all three tools ↓</a>
+      </div>
+      <div class="q-preview">
+        <div class="qp-comp">
+          <span class="qp-comp-icon">🧩</span>
+          <span class="qp-comp-name">Problem Solving · Senior Product Manager</span>
+        </div>
+        <div class="qp-item">
+          <div class="qp-num">Q3</div>
+          <div class="qp-text">Walk me through the most complex problem you've solved in the last 12 months. What was your process and how did you know when you'd found the right solution?</div>
+          <div class="qp-badge" style="background:var(--teal-dim);color:var(--teal);border:1px solid var(--teal-soft)">Behavioural</div>
+        </div>
+        <div class="qp-item">
+          <div class="qp-num">Q4</div>
+          <div class="qp-text">You've just discovered a critical flaw in a product that ships tomorrow. Walk me through exactly what you do.</div>
+          <div class="qp-badge" style="background:var(--amber-dim);color:var(--amber);border:1px solid rgba(184,112,32,0.25)">Situational</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">The problem with most interviews</p>
+    <h2 class="section-title">Same questions.<br/><em>Scripted answers.</em></h2>
+    <p class="section-sub">When every interviewer asks the same generic questions, candidates arrive with rehearsed answers that tell you nothing about whether they can actually do the job.</p>
+    <div class="compare">
+      <div class="cmp bad">
+        <div class="cmp-head">
+          <div class="cmp-label" style="color:var(--ink3)">Generic interview questions</div>
+          <div class="cmp-title">What most interviewers ask</div>
+        </div>
+        <div class="cmp-body">
+          <div class="cmp-q"><span class="cmp-icon">✗</span>"Tell me about yourself."</div>
+          <div class="cmp-q"><span class="cmp-icon">✗</span>"What's your biggest weakness?"</div>
+          <div class="cmp-q"><span class="cmp-icon">✗</span>"Where do you see yourself in five years?"</div>
+          <div class="cmp-q"><span class="cmp-icon">✗</span>"Why do you want to work here?"</div>
+          <div class="cmp-q"><span class="cmp-icon">✗</span>"Are you a team player?"</div>
+        </div>
+      </div>
+      <div class="cmp good">
+        <div class="cmp-head">
+          <div class="cmp-label">Competency-mapped questions</div>
+          <div class="cmp-title">What this tool generates</div>
+        </div>
+        <div class="cmp-body">
+          <div class="cmp-q"><span class="cmp-icon">✓</span>Tell me about a time you led a team through significant change. What was your approach and what was the outcome?</div>
+          <div class="cmp-q"><span class="cmp-icon">✓</span>Describe a situation where you had to influence a decision without direct authority. What tactics did you use?</div>
+          <div class="cmp-q"><span class="cmp-icon">✓</span>You inherit a team with low morale and underperformance. What are your first 30 days?</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="section" id="tools">
+  <div class="container">
+    <p class="eyebrow">What's inside</p>
+    <h2 class="section-title">Three tools.<br/><em>Structured hiring.</em></h2>
+    <p class="section-sub">Generate competency-mapped questions, access the question bank, and build a scorecard — the complete structured interview workflow.</p>
+    <div class="tool-list">
+      <div class="tool-row">
+        <div class="tool-num">I</div>
+        <div class="tool-body">
+          <div class="tool-tag">AI Generation</div>
+          <div class="tool-name">Interview Question Generator</div>
+          <div class="tool-desc">Configure role, seniority, industry, interview stage, duration, and question style. Select the competencies that matter. Claude generates a structured interview guide in under 60 seconds — questions distributed across competencies, scaled to your duration, with what-to-listen-for notes and follow-up probes for every question.</div>
+          <div class="tool-chips">
+            <span class="tool-chip">10 competencies</span>
+            <span class="tool-chip">5 question styles</span>
+            <span class="tool-chip">What to listen for</span>
+            <span class="tool-chip">Follow-up probes</span>
+            <span class="tool-chip">PDF export</span>
+          </div>
+        </div>
+      </div>
+      <div class="tool-row">
+        <div class="tool-num">II</div>
+        <div class="tool-body">
+          <div class="tool-tag">Ready to Use</div>
+          <div class="tool-name">34-Question Bank</div>
+          <div class="tool-desc">Pre-built, curated questions across 10 competency categories — filterable and ready to use without generating. Each question shows its type badge and has a one-click copy button. For when you need a strong question fast, without configuring a full interview guide.</div>
+          <div class="tool-chips">
+            <span class="tool-chip">34 questions</span>
+            <span class="tool-chip">10 categories</span>
+            <span class="tool-chip">Filterable</span>
+            <span class="tool-chip">One-click copy</span>
+          </div>
+        </div>
+      </div>
+      <div class="tool-row">
+        <div class="tool-num">III</div>
+        <div class="tool-body">
+          <div class="tool-tag">Evaluation Framework</div>
+          <div class="tool-name">Interview Scorecard Builder</div>
+          <div class="tool-desc">Turn your interview questions into a structured evaluation framework. 1–5 dot rating per competency with labels (Unacceptable to Outstanding), notes field per competency, and overall Advance/Hold/Decline decision. Pre-populated from the generator. Complete immediately after the interview — before memory fades and before group discussion.</div>
+          <div class="tool-chips">
+            <span class="tool-chip">1–5 rating scale</span>
+            <span class="tool-chip">Notes per competency</span>
+            <span class="tool-chip">Hiring decision</span>
+            <span class="tool-chip">Auto-populated</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPETENCIES -->
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">10 competency areas</p>
+    <h2 class="section-title">Select what matters.<br/><em>Assess what counts.</em></h2>
+    <p class="section-sub">Toggle the competencies that matter for your specific role. Questions are generated specifically for each one.</p>
+    <div class="comp-grid">
+      <div class="comp-card"><div class="cc-icon">👤</div><div class="cc-name">Leadership</div><div class="cc-desc">Guiding teams, managing performance, driving through others</div></div>
+      <div class="comp-card"><div class="cc-icon">💬</div><div class="cc-name">Communication</div><div class="cc-desc">Clarity, listening, influencing, adapting message to audience</div></div>
+      <div class="comp-card"><div class="cc-icon">🧩</div><div class="cc-name">Problem Solving</div><div class="cc-desc">Root cause analysis, generating solutions, decisions under pressure</div></div>
+      <div class="comp-card"><div class="cc-icon">🤝</div><div class="cc-name">Collaboration</div><div class="cc-desc">Cross-functional work, trust-building, constructive conflict management</div></div>
+      <div class="comp-card"><div class="cc-icon">🔄</div><div class="cc-name">Adaptability</div><div class="cc-desc">Responds to change, learns quickly, effective under ambiguity</div></div>
+      <div class="comp-card"><div class="cc-icon">⚡</div><div class="cc-name">Drive & Initiative</div><div class="cc-desc">Takes initiative, sets ambitious goals, holds self accountable</div></div>
+      <div class="comp-card"><div class="cc-icon">♟</div><div class="cc-name">Strategic Thinking</div><div class="cc-desc">Long-term focus, connects decisions to goals, spots opportunities</div></div>
+      <div class="comp-card"><div class="cc-icon">📊</div><div class="cc-name">Data & Analysis</div><div class="cc-desc">Uses data to decide, comfortable with analysis, challenges gut feel</div></div>
+      <div class="comp-card"><div class="cc-icon">⭐</div><div class="cc-name">Customer Focus</div><div class="cc-desc">Understands customer needs, uses insight to drive decisions</div></div>
+      <div class="comp-card"><div class="cc-icon">🎯</div><div class="cc-name">Delivery</div><div class="cc-desc">Delivers reliably, manages priorities, maintains quality under pressure</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCORECARD PREVIEW -->
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">Scorecard builder</p>
+    <h2 class="section-title">Rate every candidate<br/><em>on the same criteria.</em></h2>
+    <p class="section-sub">Structured scorecards make hiring decisions defensible, consistent, and comparable — especially when three candidates all felt good in the moment.</p>
+    <div class="sc-preview">
+      <div class="scp-head">
+        <div class="scp-role">Final Interview · 14 Oct 2025</div>
+        <div class="scp-name">Sarah Chen — Senior Product Manager</div>
+      </div>
+      <div class="scp-row">
+        <div class="scp-body"><div class="scp-comp">👤 Leadership</div><div class="scp-name2">Guides teams, drives through others</div></div>
+        <div class="scp-dots">
+          <div class="scp-dot filled">1</div><div class="scp-dot filled">2</div><div class="scp-dot filled">3</div><div class="scp-dot filled">4</div><div class="scp-dot">5</div>
+        </div>
+      </div>
+      <div class="scp-row">
+        <div class="scp-body"><div class="scp-comp">🧩 Problem Solving</div><div class="scp-name2">Root cause, decisions under pressure</div></div>
+        <div class="scp-dots">
+          <div class="scp-dot filled">1</div><div class="scp-dot filled">2</div><div class="scp-dot filled">3</div><div class="scp-dot filled">4</div><div class="scp-dot filled">5</div>
+        </div>
+      </div>
+      <div class="scp-row">
+        <div class="scp-body"><div class="scp-comp">♟ Strategic Thinking</div><div class="scp-name2">Long-term focus, spots opportunities</div></div>
+        <div class="scp-dots">
+          <div class="scp-dot filled">1</div><div class="scp-dot filled">2</div><div class="scp-dot filled">3</div><div class="scp-dot">4</div><div class="scp-dot">5</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">What people say</p>
+    <h2 class="section-title">Structured interviews.<br/><em>Better outcomes.</em></h2>
+    <div class="test-grid">
+      <div class="test-card">
+        <div class="stars">★★★★★</div>
+        <p>"I've been hiring for 8 years and my interviews were lazy. Same questions, gut feel at the end. I used this tool for three hires in Q3. The scorecard changed everything — three weeks later I could look back at specific evidence, not just a vague feeling."</p>
+        <p class="test-attr">Head of Engineering · Series B startup</p>
+      </div>
+      <div class="test-card">
+        <div class="stars">★★★★★</div>
+        <p>"The 'what to listen for' notes are what I didn't know I needed. I was asking decent questions but I didn't always know what a strong answer looked like vs a mediocre one. Now I do."</p>
+        <p class="test-attr">HR Manager · 50-person company</p>
+      </div>
+      <div class="test-card">
+        <div class="stars">★★★★★</div>
+        <p>"I'm a recruiter. I send clients a structured interview guide with every shortlist now. It's changed how clients see me — I'm not just supplying candidates, I'm improving their hiring process."</p>
+        <p class="test-attr">Independent Recruiter · London</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section" id="pricing">
+  <div class="container">
+    <p class="eyebrow" style="text-align:center">Pricing</p>
+    <h2 class="section-title" style="text-align:center">Three tools.<br/><em>One price.</em></h2>
+    <div class="pricing-card">
+      <div class="pricing-top">
+        <div class="pricing-kicker">Interview Question Builder</div>
+        <div class="price">$67</div>
+        <div class="price-sub">One-time · No subscription · Instant download</div>
+      </div>
+      <div class="pricing-body">
+        <ul class="feature-list">
+          <li><span class="check">✦</span>AI question generator — competency-mapped, stage-specific, duration-scaled</li>
+          <li><span class="check">✦</span>What to listen for + follow-up probes for every generated question</li>
+          <li><span class="check">✦</span>34-question bank across 10 competency categories</li>
+          <li><span class="check">✦</span>Interview scorecard builder — 1–5 ratings, notes, hiring decision</li>
+          <li><span class="check">✦</span>Copy all or export to PDF — one click</li>
+          <li><span class="check">✦</span>Works in any browser — no install, no login</li>
+          <li><span class="check">✦</span>Lifetime access — yours forever</li>
+        </ul>
+        <a href="https://malikreagan.gumroad.com/l/interview-question-builder" class="btn-purchase">
+          Get the Interview Question Builder — $67
+        </a>
+        <p class="guarantee">7-day money-back guarantee · No questions asked</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">FAQ</p>
+    <h2 class="section-title" style="margin-bottom:0">Questions.</h2>
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <h2>Structured interviews.<br/><em>Better hires.</em></h2>
+    <p>Three tools. Competency-mapped questions, curated bank, and scorecard builder. The complete structured interview workflow.</p>
+    <a href="https://malikreagan.gumroad.com/l/interview-question-builder" class="btn-primary">Get the Interview Question Builder — $67</a>
+    <p class="cta-note">One-time · 7-day guarantee · Instant download</p>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">💬 Interview Question Builder</div>
+  <div class="footer-links">
+    <a href="#">Privacy</a>
+    <a href="#">Refund Policy</a>
+    <a href="mailto:hello@malikreagan.com">Contact</a>
+  </div>
+</footer>
+
+<script>
+const FAQS = [
+  { q:"What are good competency based interview questions?", a:"Good competency-based questions are specific to the competency being assessed, ask candidates to describe real past situations rather than hypothetical responses, use action verbs that prompt STAR-format answers, and are calibrated to the seniority level of the role. For example, for a leadership competency at senior level: 'Tell me about a time you had to lead a team through significant change. What was your approach and what was the outcome?' The Interview Question Builder generates questions like these, mapped to the specific competencies that matter for your role." },
+  { q:"What is a structured interview?", a:"A structured interview is one where every candidate is asked the same pre-determined questions in the same order, evaluated against the same criteria. Research consistently shows structured interviews are significantly more predictive of job performance than unstructured ones — they reduce interviewer bias, produce comparable data across candidates, and force interviewers to assess what actually matters. The Interview Question Builder creates structured interview guides with competency-mapped questions and a scorecard for consistent evaluation." },
+  { q:"How do you evaluate candidates after an interview?", a:"The most reliable way is with a structured scorecard completed immediately after the interview — before discussing with other interviewers. Rate each competency on a consistent scale (1-5), capture specific evidence for each rating, note concerns or standout moments, and record your overall recommendation. The Interview Question Builder's scorecard builder produces this framework automatically from your selected competencies." },
+  { q:"What is the STAR method for interview questions?", a:"STAR stands for Situation, Task, Action, Result. The interviewer asks about a past situation, and the candidate describes: the Situation they were in, the Task they were responsible for, the Actions they took, and the Results that followed. STAR questions are more predictive than hypothetical questions because they're grounded in what candidates have actually done. The Interview Question Builder generates STAR-format behavioural questions with follow-up probes to draw out each element." },
+  { q:"Can I use this for different seniority levels?", a:"Yes. The generator is calibrated to seniority level — from junior/entry level through to executive. Questions for a junior hire focus on learning agility and foundational skills; questions for a director-level hire focus on strategic thinking, stakeholder management, and organisational leadership. The question bank is suitable across all levels with appropriate follow-up probing." },
+  { q:"What format is the tool?", a:"A single HTML file. Open in any browser — no install, no login. Copy the generated interview guide with one click or export to PDF using your browser's print function. The AI generation features require an internet connection; the question bank and scorecard work fully offline." }
+];
+
+const faqList = document.getElementById('faqList');
+FAQS.forEach((f, i) => {
+  const div = document.createElement('div');
+  div.className = 'faq-item';
+  div.innerHTML = `<button class="faq-q" onclick="toggleFaq(${i})">${f.q}<span class="faq-toggle" id="ftog${i}">+</span></button><div class="faq-a" id="fans${i}">${f.a}</div>`;
+  faqList.appendChild(div);
+});
+
+function toggleFaq(i) {
+  const ans = document.getElementById('fans'+i);
+  const tog = document.getElementById('ftog'+i);
+  const open = ans.style.display === 'block';
+  document.querySelectorAll('.faq-a').forEach(a => a.style.display='none');
+  document.querySelectorAll('.faq-toggle').forEach(t => t.textContent='+');
+  if (!open) { ans.style.display='block'; tog.textContent='−'; }
+}
+
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.style.opacity='1'; e.target.style.transform='translateY(0)'; }
+  });
+}, { threshold: 0.07 });
+document.querySelectorAll('.section').forEach(s => {
+  s.style.opacity='0'; s.style.transform='translateY(18px)';
+  s.style.transition='opacity 0.5s ease, transform 0.5s ease';
+  obs.observe(s);
+});
+</script>
+</body>
+</html>
